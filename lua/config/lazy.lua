@@ -19,10 +19,6 @@ require("lazy").setup({
     -- LazyVim core + builtin specs
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
 
-    -- Language extras
-    { import = "lazyvim.plugins.extras.lang.python" },
-    { import = "lazyvim.plugins.extras.lang.typescript" },
-
     -- Your own plugins
     { import = "plugins" },
   },
